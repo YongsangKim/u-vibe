@@ -37,7 +37,7 @@ html[data-theme="dark"] {
   --line-2: rgba(255, 255, 255, 0.16);
   --fg: #f3f2ec;
   --fg-dim: #a7adb3;
-  --fg-mute: #6f767d;
+  --fg-mute: #7d848b;
   --accent-ink: #c7f94b;
   --shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.85);
   --grid-line: rgba(255, 255, 255, 0.045);
@@ -55,7 +55,7 @@ html[data-theme="light"] {
   --line-2: rgba(12, 14, 15, 0.2);
   --fg: #0c0e0f;
   --fg-dim: #4e545a;
-  --fg-mute: #7f858b;
+  --fg-mute: #6d7379;
   --accent-ink: #4f7000;
   --shadow: 0 24px 60px -30px rgba(20, 24, 10, 0.35);
   --grid-line: rgba(12, 14, 15, 0.055);
@@ -136,6 +136,7 @@ strong { font-weight: 600; }
 }
 main { position: relative; z-index: 1; }
 .section { padding-block: var(--section-y); position: relative; }
+section[id] { scroll-margin-top: 92px; }
 .section-alt {
   background: var(--bg-2);
   border-top: 1px solid var(--line);
@@ -317,7 +318,7 @@ html[data-theme="light"] .hero::before { opacity: 0.5; }
 }
 .hero-title {
   margin-top: 26px;
-  font-size: clamp(2.55rem, 6.1vw, 5.4rem);
+  font-size: clamp(2.45rem, 5.4vw, 4.95rem);
   line-height: 1.045; letter-spacing: -0.045em; font-weight: 700;
 }
 .hero-title .mark {
@@ -430,9 +431,10 @@ html[data-theme="light"] .hero::before { opacity: 0.5; }
   background: var(--bg-2); padding-block: 18px;
 }
 .marquee-track {
-  display: flex; align-items: center; gap: 30px; width: max-content;
-  animation: marquee 42s linear infinite;
+  display: flex; width: max-content;
+  animation: marquee 44s linear infinite;
 }
+.marquee-group { display: flex; align-items: center; gap: 30px; padding-right: 30px; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 .marquee span {
   font-size: clamp(15px, 1.3vw, 19px); font-weight: 600; letter-spacing: -0.02em;
@@ -867,7 +869,7 @@ html[data-theme="light"] .work-thumb.sf {
   .contact-actions .btn { width: 100%; }
   .work-body { padding: 22px; }
   .faq-body p { padding-right: 10px; }
-  .hero-title { font-size: clamp(2.2rem, 8.6vw, 3rem); }
+  .hero-title { font-size: clamp(2.15rem, 8.2vw, 2.9rem); }
   .marquee i { font-size: 10px; }
 }
 
