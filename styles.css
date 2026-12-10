@@ -499,7 +499,7 @@ html[data-theme="light"] .hero::before { opacity: 0.3; }
 
 /* ---------- work ---------- */
 .work-featured {
-  display: grid; grid-template-columns: 1.08fr 0.92fr; align-items: stretch;
+  display: grid; grid-template-columns: 1.22fr 0.78fr; align-items: stretch;
 }
 .work-media {
   position: relative; padding: clamp(18px, 2.4vw, 34px);
