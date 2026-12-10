@@ -334,8 +334,9 @@ html[data-theme="light"] .hero::before { opacity: 0.5; }
 }
 .hero-title.is-in .mark::after { transform: scaleX(1); }
 .hero-sub {
-  margin-top: 30px; max-width: 46ch; color: var(--fg-dim);
+  margin-top: 30px; max-width: 58ch; color: var(--fg-dim);
   font-size: clamp(15px, 0.75vw + 13px, 18px); line-height: 1.8;
+  text-wrap: pretty;
 }
 .hero-actions { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px; }
 
@@ -365,9 +366,9 @@ html[data-theme="light"] .hero::before { opacity: 0.5; }
 .orb-glow {
   position: absolute; inset: 6%; border-radius: 50%;
   background:
-    radial-gradient(circle at 38% 34%, color-mix(in srgb, var(--accent) 55%, transparent), transparent 62%),
-    radial-gradient(circle at 66% 68%, color-mix(in srgb, var(--accent-2) 48%, transparent), transparent 60%);
-  filter: blur(34px);
+    radial-gradient(circle at 40% 36%, color-mix(in srgb, var(--accent) 42%, transparent), transparent 58%),
+    radial-gradient(circle at 64% 66%, color-mix(in srgb, var(--accent-2) 34%, transparent), transparent 58%);
+  filter: blur(38px); opacity: 0.6;
   animation: breathe 9s ease-in-out infinite;
 }
 @keyframes breathe {
@@ -377,7 +378,7 @@ html[data-theme="light"] .hero::before { opacity: 0.5; }
 .orb-ring {
   position: absolute; border-radius: 50%; border: 1px solid var(--line);
 }
-.orb-ring.o1 { inset: 12%; }
+.orb-ring.o1 { inset: 12%; border-color: var(--line-2); }
 .orb-ring.o2 {
   inset: 22%; border-style: dashed; border-color: var(--line-2);
   animation: spin 60s linear infinite;
