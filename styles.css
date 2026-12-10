@@ -435,7 +435,7 @@ html[data-theme="light"] .hero::before { opacity: 0.3; }
 }
 .marquee-track {
   display: flex; width: max-content;
-  animation: marquee 44s linear infinite;
+  animation: marquee 60s linear infinite;
 }
 .marquee-group { display: flex; align-items: center; gap: 30px; padding-right: 30px; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
